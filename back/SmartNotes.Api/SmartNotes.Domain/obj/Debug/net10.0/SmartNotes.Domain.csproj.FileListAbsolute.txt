@@ -1,0 +1,11 @@
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\bin\Debug\net10.0\SmartNotes.Domain.deps.json
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\bin\Debug\net10.0\SmartNotes.Domain.dll
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\bin\Debug\net10.0\SmartNotes.Domain.pdb
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\SmartNotes.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\SmartNotes.Domain.AssemblyInfoInputs.cache
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\SmartNotes.Domain.AssemblyInfo.cs
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\SmartNotes.Domain.csproj.CoreCompileInputs.cache
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\SmartNotes.Domain.dll
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\refint\SmartNotes.Domain.dll
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\SmartNotes.Domain.pdb
+C:\Users\serhii.synyshyn\smartnotes-proto-v1\back\SmartNotes.Api\SmartNotes.Domain\obj\Debug\net10.0\ref\SmartNotes.Domain.dll

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/SmartNotes.Api/">
+    <Project Path="SmartNotes.Api/SmartNotes.Domain/SmartNotes.Domain.csproj" />
+    <Project Path="SmartNotes.Api/SmartNotes.Infrastructure/SmartNotes.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="SmartNotes.Api/SmartNotes.Api.csproj" />
+</Solution>

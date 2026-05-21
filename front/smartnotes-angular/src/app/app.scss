@@ -1,0 +1,104 @@
+:host {
+    display: block;
+    min-height: 100dvh;
+    color: var(--text);
+    background: transparent;
+}
+
+.app-shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 1.25rem 1rem 2rem;
+}
+
+.topbar {
+    display: grid;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 1rem 1rem 1.1rem;
+    border: 1px solid var(--border);
+    border-radius: 1.1rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.08));
+    box-shadow: var(--shadow);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.brand {
+    display: flex;
+    gap: 0.9rem;
+    align-items: center;
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 0.75rem;
+    background: linear-gradient(135deg, var(--danger), var(--accent));
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08) inset, 0 8px 24px rgba(244, 63, 94, 0.2);
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    line-height: 1.1;
+}
+
+p {
+    margin: 0.2rem 0 0;
+    color: var(--muted);
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.tabs a {
+    padding: 0.52rem 0.9rem;
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--text);
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+    font-weight: 600;
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.tabs a.active,
+.tabs a:focus-visible {
+    color: #fff;
+    background: linear-gradient(135deg, var(--danger), var(--accent));
+    border-color: transparent;
+    outline: none;
+    transform: translateY(-1px);
+}
+
+.content {
+    border-radius: 1.1rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    padding: 1rem;
+    box-shadow: var(--shadow);
+}
+
+@media (min-width: 768px) {
+    .app-shell {
+        padding: 2rem 2rem 3rem;
+    }
+
+    .topbar {
+        grid-template-columns: 1fr auto;
+    }
+
+    .content {
+        padding: 1.4rem;
+    }
+}

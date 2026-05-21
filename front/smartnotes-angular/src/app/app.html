@@ -1,0 +1,23 @@
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">SN</span>
+      <div>
+        <h1>{{ appTitle }}</h1>
+        <p>Captura, procesa y revisa notas en segundos.</p>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="Navegacion principal">
+      <a routerLink="/create" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Crear nota</a>
+      <a routerLink="/processed" routerLinkActive="active">Ver procesadas</a>
+      <a routerLink="/notes" routerLinkActive="active">Lista de notas</a>
+    </nav>
+  </header>
+
+  <main class="content" id="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <app-chat-widget></app-chat-widget>
+</div>

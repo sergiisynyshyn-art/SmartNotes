@@ -1,0 +1,26 @@
+@SmartNotes.Api_HostAddress = http://localhost:5002
+
+GET {{SmartNotes.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# Chat Endpoint - Valid Request
+POST {{SmartNotes.Api_HostAddress}}/api/chat
+Content-Type: application/json
+
+{
+  "message": "Hello, what is the capital of France?"
+}
+
+###
+
+# Chat Endpoint - Empty Message (should fail validation)
+POST {{SmartNotes.Api_HostAddress}}/api/chat
+Content-Type: application/json
+
+{
+  "message": ""
+}
+
+###
